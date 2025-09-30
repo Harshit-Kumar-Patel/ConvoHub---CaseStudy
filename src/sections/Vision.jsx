@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Container } from '../components/Container';
-import { caseStudy } from '../content/caseStudy';
+import { useCaseStudy } from '../context/CaseStudyContext';
 
 const headingVariants = {
   hidden: { opacity: 0 },
@@ -28,6 +28,7 @@ const wordVariants = {
 };
 
 export function Vision() {
+  const caseStudy = useCaseStudy();
   const headlineWords = caseStudy.vision.headline.split(' ');
   const narrativeWords = caseStudy.vision.narrative.split(' ');
 

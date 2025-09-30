@@ -16,25 +16,36 @@ export const caseStudy = {
       'Admins lack visibility: which notices were read, where confusion persists, and which cohorts need attention.',
     ],
   },
-  goals: [
-    { title: 'Single source of truth', desc: 'Centralize announcements, chats, DMs, and feedback so students don’t context-switch.' },
-    { title: 'Notice delivery you can trust', desc: 'Ensure time‑critical updates are seen with read tracking and gentle reminders.' },
-    { title: 'Verified identities', desc: 'Create a safer space with real profiles tied to cohorts and academic context.' },
-    { title: 'Healthy discourse', desc: 'Guide community norms through default privacy, mod tooling, and gentle nudges.' },
-    { title: 'Measurable impact', desc: 'Target >90% notice read‑within‑24h, 60% drop in WhatsApp reliance, higher student satisfaction.' },
-  ],
-  hypothesis: [
-    'If conversations move into a verified, student‑first space with clear channels (notices, cohort, DMs, feedback), trust will increase and noise will drop.',
-    'If admins can see delivery/reads and clarify confusion quickly, deadlines will be met more reliably.',
-    'If feedback can be shared with optional anonymity, issues surface earlier and get resolved faster.',
+  impact: [
+    { 
+      icon: 'CheckCircle', 
+      metric: 90, 
+      suffix: "%", 
+      desc: "Target for notice read-rate within 24h",
+      color: "from-emerald-400 to-green-500"
+    },
+    { 
+      icon: 'MessageCircleOff', 
+      metric: 60, 
+      suffix: "%", 
+      desc: "Reduction in WhatsApp reliance for official comms",
+      color: "from-green-500 to-cyan-500"
+    },
+    { 
+      icon: 'Heart', 
+      metric: 85, 
+      suffix: "%", 
+      desc: "Target for improved student satisfaction score",
+      color: "from-cyan-500 to-blue-500"
+    }
   ],
   features: [
-    { title: 'Notice Board', desc: 'Priority announcements with read receipts and gentle reminders to reduce missed deadlines.', icon: 'sparkles' },
-    { title: 'Cohort Chat', desc: 'Real‑time group conversation with pinned resources, reply threads, and mod tools.', icon: 'lightning' },
-    { title: 'Direct Messaging', desc: 'DMs between verified profiles to coordinate projects and peer help safely.', icon: 'target' },
-    { title: 'Verified Profiles', desc: 'Cohort, program, skills, and interests — context that builds trust and relevance.', icon: 'chart' },
-    { title: 'Feedback Box', desc: 'Raise issues privately with optional anonymity and status tracking until resolution.', icon: 'sparkles' },
-    { title: 'Search & Mentions', desc: 'Find people, topics, and notices across cohorts; mention peers to loop them in.', icon: 'lightning' },
+    { title: 'Notice Board', desc: 'Priority announcements with read receipts and gentle reminders to reduce missed deadlines.', icon: 'Bell' },
+    { title: 'Cohort Chat', desc: 'Real‑time group conversation with pinned resources, reply threads, and mod tools.', icon: 'Users' },
+    { title: 'Direct Messaging', desc: 'DMs between verified profiles to coordinate projects and peer help safely.', icon: 'Send' },
+    { title: 'Verified Profiles', desc: 'Cohort, program, skills, and interests — context that builds trust and relevance.', icon: 'BadgeCheck' },
+    { title: 'Feedback Box', desc: 'Raise issues privately with optional anonymity and status tracking until resolution.', icon: 'Archive' },
+    { title: 'Search & Mentions', desc: 'Find people, topics, and notices across cohorts; mention peers to loop them in.', icon: 'Search' },
   ],
   vision: {
     headline: 'Connect, collaborate, and grow — in one place',
@@ -50,7 +61,6 @@ export const caseStudy = {
     cons: [
       'Walled garden risk: some students may resist leaving familiar apps.',
       'Building a new surface requires moderation and onboarding effort.',
-      'MVP trims power‑features (e.g., advanced AI moderation) for focus.',
     ],
     risks: [
       'Adoption stalls without champion instructors and clear value moments.',

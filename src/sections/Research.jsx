@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { SectionHeading } from '../components/SectionHeading'
 import { Card } from '../components/Card'
-import { caseStudy } from '../content/caseStudy'
+import { useCaseStudy } from '../context/CaseStudyContext'
 import { staggerContainer, fadeUpItem, scaleIn } from '../lib/motion'
 
 function Bar({ label, value }) {
@@ -26,6 +26,7 @@ function Bar({ label, value }) {
 }
 
 export function Research() {
+  const caseStudy = useCaseStudy()
   return (
     <section className="py-12 md:py-16">
       <Container>

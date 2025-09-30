@@ -1,10 +1,11 @@
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
 import { Button } from '../components/Button'
-import { caseStudy } from '../content/caseStudy'
+import { useCaseStudy } from '../context/CaseStudyContext'
 import { scaleIn, fadeUpItem, staggerContainer } from '../lib/motion'
 
 export function Closing() {
+  const caseStudy = useCaseStudy()
   return (
     <footer className="py-12 md:py-14">
       <Container>

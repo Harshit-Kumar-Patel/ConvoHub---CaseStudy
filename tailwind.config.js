@@ -18,8 +18,8 @@ export default {
     extend: {
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui'],
-        display: ['Outfit', 'ui-sans-serif'],
-        serif: ['Playfair Display', 'serif'], // Add new serif font
+        display: ['Outfit', 'Inter', 'ui-sans-serif'],
+        mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
       },
       colors: {
         brand: {
