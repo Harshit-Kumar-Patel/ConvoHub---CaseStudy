@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { Container } from '../components/Container'
+import { Divider } from '../components/Divider'
 import { Button } from '../components/Button'
 import { useCaseStudy } from '../context/CaseStudyContext'
 import { Icon } from '../components/Icon'
@@ -23,6 +24,9 @@ export function Closing() {
             <motion.p variants={fadeUpItem} className="mt-2.5 text-slate-300 max-w-2xl mx-auto">{caseStudy.closing.outcome}</motion.p>
             <motion.p variants={fadeUpItem} className="mt-1.5 text-slate-400 text-sm">{caseStudy.closing.note}</motion.p>
           </div>
+
+          {/* Section divider between Outcome and Contact */}
+          <Divider className="my-6 md:my-8" />
 
           {caseStudy.personal && (
             <motion.div variants={fadeUpItem} className="mt-8 mb-2 text-center">
