@@ -13,7 +13,13 @@ function Bar({ label, value }) {
         <span className="font-semibold text-slate-200">{value}%</span>
       </div>
       <div className="mt-2 h-2 rounded-full bg-white/10">
-        <div className="h-2 rounded-full bg-brand-500" style={{ width: `${value}%` }} />
+        <motion.div
+          className="h-2 rounded-full bg-brand-500"
+          initial={{ width: 0 }}
+          whileInView={{ width: `${value}%` }}
+          transition={{ duration: 0.8, ease: 'easeOut' }}
+          viewport={{ once: true }}
+        />
       </div>
     </div>
   )

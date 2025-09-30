@@ -10,14 +10,14 @@ export function Hero() {
   const y2 = useTransform(scrollYProgress, [0, 1], [0, -80])
   const y3 = useTransform(scrollYProgress, [0, 1], [0, 40])
   return (
-    <header className="pt-16 pb-12 md:pt-20 md:pb-14">
+    <header className="pt-12 pb-8 md:pt-20 md:pb-14">
       <Container>
         <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-b from-white/10 to-white/5 p-8 md:p-10 shadow-soft">
           <div className="pointer-events-none absolute inset-0 -z-10 bg-hero-gradient" />
           {/* Animated gradient blobs */}
-          <motion.div style={{ y: y1 }} className="pointer-events-none absolute -top-16 -left-10 h-56 w-56 rounded-full bg-brand-500/30 blob" />
-          <motion.div style={{ y: y2 }} className="pointer-events-none absolute -bottom-16 -right-10 h-64 w-64 rounded-full bg-violet-500/25 blob" />
-          <motion.div style={{ y: y3 }} className="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 h-40 w-40 rounded-full bg-fuchsia-500/20 blob" />
+          <motion.div style={{ y: y1 }} className="pointer-events-none absolute -top-16 -left-10 h-56 w-56 rounded-full bg-brand-500/30 blob hidden md:block" />
+          <motion.div style={{ y: y2 }} className="pointer-events-none absolute -bottom-16 -right-10 h-64 w-64 rounded-full bg-violet-500/25 blob hidden md:block" />
+          <motion.div style={{ y: y3 }} className="pointer-events-none absolute top-1/3 left-1/2 -translate-x-1/2 h-40 w-40 rounded-full bg-fuchsia-500/20 blob hidden md:block" />
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
