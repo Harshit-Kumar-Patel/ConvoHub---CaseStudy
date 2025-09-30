@@ -9,15 +9,15 @@ export const caseStudy = {
     summary:
       'Organizations juggle Slack/Teams/Email where critical updates get buried in chatter. Visibility is fragmented, privacy/compliance risks add anxiety, and there’s no single source of truth. What if communication lived in a secure, role-aware space with clear announcement delivery, structured team channels, and a trusted feedback path? ConvoHub explores that answer.',
     problems: [
-      'Project updates and decisions get scattered across tools; context is lost and duplication grows.',
-      'Important announcements drown in channel noise, causing missed milestones and rework.',
-      'Limited verification/clarity of roles and teams leads to confusion and slower execution.',
-      'Sensitive issues lack safe reporting options; fear of repercussions silences feedback.',
-      'Leaders lack visibility into who saw what, where blockers are, and which teams need support.',
+      { text: 'Project updates and decisions get scattered across tools; context is lost and duplication grows.', icon: 'GitMerge' },
+      { text: 'Important announcements drown in channel noise, causing missed milestones and rework.', icon: 'Megaphone' },
+      { text: 'Limited verification/clarity of roles and teams leads to confusion and slower execution.', icon: 'BadgeCheck' },
+      { text: 'Sensitive issues lack safe reporting options; fear of repercussions silences feedback.', icon: 'ShieldAlert' },
+      { text: 'Leaders lack visibility into who saw what, where blockers are, and which teams need support.', icon: 'LineChart' },
     ],
   },
   impact: [
-    { icon: 'CheckCircle', metric: 90, suffix: '%', desc: 'Target for milestone announcement read-rate within 24h', color: 'from-emerald-400 to-green-500' },
+    { icon: 'CircleCheck', metric: 90, suffix: '%', desc: 'Target for milestone announcement read-rate within 24h', color: 'from-emerald-400 to-green-500' },
     { icon: 'MessageCircleOff', metric: 70, suffix: '%', desc: 'Reduction in time lost due to missed updates', color: 'from-green-500 to-cyan-500' },
     { icon: 'Heart', metric: 80, suffix: '%', desc: 'Improved manager visibility/satisfaction score', color: 'from-cyan-500 to-blue-500' },
   ],
@@ -71,5 +71,20 @@ export const caseStudy = {
     contactCta: 'Contact Me',
     contactUrl: 'mailto:hello@example.com',
     prototypeUrl: '#overview',
+  },
+  personal: {
+    name: 'Harshit Kumar Patel',
+    title: 'Aspiring Product Manager',
+    bio: 'A passionate product enthusiast bridging the gap between user needs and business goals through technology and user-centric design.',
+    location: 'Chennai, India',
+    email: 'work.harshitpatel@gmail.com',
+    phone: '+91 6386226495',
+    resumeUrl: '/resume.pdf',
+    availability: 'Open for freelancing or internships',
+    socials: {
+      linkedin: 'https://www.linkedin.com/in/harshit-patel-900729205/',
+      github: 'https://github.com/Harhsit-Kumar-Patel/',
+      portfolio: 'https://harshitpatel-portfolio.netlify.app/',
+    },
   },
 }

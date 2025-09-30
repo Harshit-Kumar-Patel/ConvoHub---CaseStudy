@@ -1,14 +1,12 @@
 import { useEffect, useState } from 'react'
 import { Container } from './Container'
-
 const links = [
   { href: '#overview', label: 'Overview' },
   { href: '#background', label: 'Background' },
   { href: '#impact', label: 'Impact' },
   { href: '#features', label: 'Features' },
-  { href: '#vision', label: 'Vision' },
-  { href: '#tradeoffs', label: 'Trade-offs' },
   { href: '#research', label: 'Research' },
+  { href: '#tradeoffs', label: 'Trade-offs' },
   { href: '#outcome', label: 'Outcome' },
 ]
 
@@ -18,18 +16,37 @@ export function Navbar() {
     const hash = window.location.hash || '#/education'
     return hash.startsWith('#/') ? hash.slice(2) : 'education'
   })
+  const [activeSection, setActiveSection] = useState('overview')
+
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8)
     onScroll()
     window.addEventListener('scroll', onScroll)
+
     const onHashChange = () => {
       const hash = window.location.hash || '#/education'
       setRoute(hash.startsWith('#/') ? hash.slice(2) : 'education')
     }
     window.addEventListener('hashchange', onHashChange)
+
+    // Scroll spy via IntersectionObserver
+    const sectionIds = links.map((l) => l.href.replace('#', ''))
+    const options = { root: null, rootMargin: '0px 0px -55% 0px', threshold: [0, 0.2, 0.5, 1] }
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries
+        .filter((e) => e.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0]
+      if (visible?.target?.id) setActiveSection(visible.target.id)
+    }, options)
+
+    const elements = sectionIds.map((id) => document.getElementById(id)).filter(Boolean)
+    elements.forEach((el) => observer.observe(el))
+
     return () => {
       window.removeEventListener('scroll', onScroll)
       window.removeEventListener('hashchange', onHashChange)
+      elements.forEach((el) => observer.unobserve(el))
+      observer.disconnect()
     }
   }, [])
 
@@ -57,7 +74,13 @@ export function Navbar() {
             </a>
           </div>
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="px-2 py-1 rounded-md hover:text-white hover:bg-white/10 transition-colors">{l.label}</a>
+            <a
+              key={l.href}
+              href={l.href}
+              className={`px-2 py-1 rounded-md transition-colors ${activeSection === l.href.substring(1) ? 'text-white bg-white/10' : 'hover:text-white hover:bg-white/10'}`}
+            >
+              {l.label}
+            </a>
           ))}
         </nav>
       </Container>

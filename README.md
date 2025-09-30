@@ -39,7 +39,8 @@ ConvoHub - CaseStudy/
 │  ├─ main.jsx                # App bootstrap
 │  ├─ App.jsx                 # Page composition
 │  ├─ content/
-│  │  └─ caseStudy.js         # Edit your case study content here
+│  │  ├─ caseStudy.education.js    # Education-focused content
+│  │  └─ caseStudy.professional.js # Professional-focused content
 │  ├─ components/             # shadcn-like UI primitives
 │  │  ├─ Badge.jsx
 │  │  ├─ Button.jsx
@@ -51,7 +52,6 @@ ConvoHub - CaseStudy/
 │     ├─ Background.jsx
 │     ├─ Closing.jsx
 │     ├─ Features.jsx
-│     ├─ Goals.jsx
 │     ├─ Hero.jsx
 │     ├─ Research.jsx
 │     ├─ Tradeoffs.jsx
@@ -59,7 +59,11 @@ ConvoHub - CaseStudy/
 ```
 
 ## Customize Content
-Update `src/content/caseStudy.js`. All sections pull from this JSON-like object. Replace the placeholder copy with your own case study text.
+Update `src/content/caseStudy.education.js` and `src/content/caseStudy.professional.js`. All sections pull from an injected `caseStudy` object via `CaseStudyProvider`.
+
+Routing between the two pages is handled with hash routes:
+- Education page: `#/education`
+- Professional page: `#/professional`
 
 ## Design Notes
 - Tailwind config includes a `brand` color scale and a radial `hero-gradient` background.

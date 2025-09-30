@@ -9,15 +9,15 @@ export const caseStudy = {
     summary:
       'Modern cohorts coordinate on WhatsApp/Telegram where messages get buried, profiles are unverified, and privacy is uncertain. Important notices are missed, and there’s no official channel to raise concerns. Accredian asked: what if communication lived in a focused, student-only space with verified identities, clear notice delivery, and a respectful culture by design? ConvoHub explores that answer.',
     problems: [
-      'Academic conversations compete with memes and spam in generic apps; signal is low and context is lost.',
-      'Students mute noisy groups; announcements fail to reach when it matters, causing missed deadlines.',
-      'No verified identity — impersonation risk, reduced trust, and accountability gaps.',
-      'Sensitive issues lack a safe reporting path; fear of judgment discourages honest feedback.',
-      'Admins lack visibility: which notices were read, where confusion persists, and which cohorts need attention.',
+      { text: 'Academic conversations compete with memes and spam in generic apps; signal is low and context is lost.', icon: 'MessageSquare' },
+      { text: 'Students mute noisy groups; announcements fail to reach when it matters, causing missed deadlines.', icon: 'BellRing' },
+      { text: 'No verified identity — impersonation risk, reduced trust, and accountability gaps.', icon: 'ShieldAlert' },
+      { text: 'Sensitive issues lack a safe reporting path; fear of judgment discourages honest feedback.', icon: 'ShieldCheck' },
+      { text: 'Admins lack visibility: which notices were read, where confusion persists, and which cohorts need attention.', icon: 'LineChart' },
     ],
   },
   impact: [
-    { icon: 'CheckCircle', metric: 90, suffix: '%', desc: 'Target for notice read-rate within 24h', color: 'from-emerald-400 to-green-500' },
+    { icon: 'CircleCheck', metric: 90, suffix: '%', desc: 'Target for notice read-rate within 24h', color: 'from-emerald-400 to-green-500' },
     { icon: 'MessageCircleOff', metric: 60, suffix: '%', desc: 'Reduction in WhatsApp reliance for official comms', color: 'from-green-500 to-cyan-500' },
     { icon: 'Heart', metric: 85, suffix: '%', desc: 'Target for improved student satisfaction score', color: 'from-cyan-500 to-blue-500' },
   ],
@@ -71,5 +71,20 @@ export const caseStudy = {
     contactCta: 'Contact Me',
     contactUrl: 'mailto:hello@example.com',
     prototypeUrl: '#overview',
+  },
+  personal: {
+    name: 'Harshit Kumar Patel',
+    title: 'Aspiring Product Manager',
+    bio: 'A passionate product enthusiast bridging the gap between user needs and business goals through technology and user-centric design.',
+    location: 'Chennai, India',
+    email: 'work.harshitpatel@gmail.com',
+    phone: '+91 6386226495',
+    resumeUrl: '/resume.pdf',
+    availability: 'Open for freelancing or internships',
+    socials: {
+      linkedin: 'https://www.linkedin.com/in/harshit-patel-900729205/',
+      github: 'https://github.com/Harhsit-Kumar-Patel/',
+      portfolio: 'https://harshitpatel-portfolio.netlify.app/',
+    },
   },
 }
