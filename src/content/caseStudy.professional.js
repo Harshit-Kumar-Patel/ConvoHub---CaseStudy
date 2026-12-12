@@ -82,7 +82,7 @@ export const caseStudy = {
     resumeUrl: '/resume.pdf',
     availability: 'Open for freelancing or internships',
     socials: {
-      linkedin: 'https://www.linkedin.com/in/harshit-patel-900729205/',
+      linkedin: 'https://www.linkedin.com/in/harshit-patel----/',
       github: 'https://github.com/Harshit-Kumar-Patel/',
       portfolio: 'https://harshitpatel-portfolio.netlify.app/',
     },
